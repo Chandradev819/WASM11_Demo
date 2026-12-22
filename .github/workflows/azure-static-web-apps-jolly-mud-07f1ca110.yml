@@ -17,7 +17,7 @@ env:
   DOTNET_VERSION: '11.0.x'
   API_PROJECT: 'Api/Api.csproj'
   API_PUBLISH_DIR: 'publish-api'
-  CLIENT_PROJECT: 'YourBlazorApp.csproj'
+  CLIENT_PROJECT: 'WASM11_Demo.csproj'
   CLIENT_PUBLISH_DIR: 'publish-client'
 
 jobs:
